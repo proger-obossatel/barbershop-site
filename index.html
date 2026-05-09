@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurum Barbers — Premium Cuts</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..800&family=Playfair+Display:wght@500..800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader__card" data-glass>
+      <div class="loader__mark" aria-hidden="true"></div>
+      <div class="loader__text">
+        <div class="loader__line"></div>
+        <div class="loader__line loader__line--sm"></div>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar" data-glass id="top">
+    <div class="container topbar__inner">
+      <a class="brand" href="#" aria-label="Aurum Barbers home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">
+          <span class="brand__name">Aurum</span>
+          <span class="brand__sub">Barbers</span>
+        </span>
+      </a>
+
+      <button class="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span class="navToggle__line" aria-hidden="true"></span>
+        <span class="navToggle__line" aria-hidden="true"></span>
+      </button>
+
+      <nav id="siteNav" class="nav" aria-label="Primary">
+        <a class="nav__link" href="#services">Services</a>
+        <a class="nav__link" href="#pricing">Pricing</a>
+        <a class="nav__link" href="#gallery">Gallery</a>
+        <a class="nav__link" href="#reviews">Reviews</a>
+        <a class="nav__link" href="#booking">Booking</a>
+        <a class="nav__link" href="#visit">Visit</a>
+        <a class="nav__link" href="#map">Map</a>
+        <a class="nav__link" href="#contact">Contact</a>
+        <a class="btn btn--gold nav__cta" href="#booking">Book now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__img" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">Luxury grooming • precision fades • classic craft</p>
+          <h1 class="hero__title">
+            Premium cuts with
+            <span class="txtGold">quiet confidence</span>.
+          </h1>
+          <p class="hero__lead">
+            A modern barbershop experience: warm lighting, clean lines, and detail-first service—built for busy schedules.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--gold btn--lg" href="#booking">Book an appointment</a>
+            <a class="btn btn--ghost btn--lg" href="#services">Explore services</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="metaPill" data-glass>
+              <span class="metaPill__k">Next available</span>
+              <span class="metaPill__v">Today</span>
+            </div>
+            <div class="metaPill" data-glass>
+              <span class="metaPill__k">Avg. appointment</span>
+              <span class="metaPill__v">35 min</span>
+            </div>
+            <div class="metaPill" data-glass>
+              <span class="metaPill__k">Rated</span>
+              <span class="metaPill__v">4.9 / 5</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero__card reveal" data-glass aria-label="Highlights">
+          <div class="cardTitle">
+            <span class="dot"></span>
+            <span>Signature experience</span>
+          </div>
+          <ul class="checklist">
+            <li>Consultation + style match</li>
+            <li>Skin fade &amp; texture work</li>
+            <li>Hot towel finish (optional)</li>
+            <li>Aftercare recommendations</li>
+          </ul>
+          <div class="hero__cardActions">
+            <a class="btn btn--soft" href="#visit">Hours &amp; location</a>
+            <a class="btn btn--gold" href="#pricing">View pricing</a>
+          </div>
+          <p class="fineprint">Walk-ins welcome when available.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="booking" aria-label="Booking">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Book your appointment.</h2>
+          <p class="subhead">Instant confirmation + optional calendar invite. No account required.</p>
+        </div>
+
+        <div class="booking">
+          <form class="booking__form reveal" data-glass id="bookingForm" novalidate>
+            <div class="formGrid">
+              <label class="field">
+                <span class="field__label">Service</span>
+                <select class="input" name="service" required>
+                  <option value="" selected disabled>Select a service</option>
+                  <option>Precision cut</option>
+                  <option>Skin fade</option>
+                  <option>Cut + beard</option>
+                  <option>Beard design</option>
+                  <option>Kids cut</option>
+                  <option>Line-up</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Barber</span>
+                <select class="input" name="barber" required>
+                  <option value="" selected disabled>Choose a barber</option>
+                  <option>Any available</option>
+                  <option>Marco — Senior barber</option>
+                  <option>Noah — Fade specialist</option>
+                  <option>Lena — Beard + detail</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Date</span>
+                <input class="input" type="date" name="date" required>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Time</span>
+                <input class="input" type="time" name="time" required>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Full name</span>
+                <input class="input" name="name" autocomplete="name" placeholder="Your name" required>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Phone</span>
+                <input
+                  class="input"
+                  name="phone"
+                  autocomplete="tel"
+                  inputmode="numeric"
+                  placeholder="2125550123"
+                  minlength="10"
+                  maxlength="11"
+                  pattern="^\d{10}$|^1\d{10}$"
+                  title="US phone: 10 digits, or 11 digits starting with 1"
+                  data-phone
+                  aria-describedby="bookingPhoneError"
+                  required>
+                <span class="field__error" id="bookingPhoneError" aria-live="polite"></span>
+              </label>
+
+              <label class="field field--full">
+                <span class="field__label">Notes (optional)</span>
+                <textarea class="input input--ta" name="notes" rows="4" placeholder="Hair length, inspiration, special requests…"></textarea>
+              </label>
+            </div>
+
+            <div class="formActions">
+              <button class="btn btn--gold" type="submit">Confirm booking</button>
+              <a class="btn btn--ghost" href="#pricing">See pricing</a>
+              <p class="fineprint" id="bookingStatus" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="booking__result" id="bookingResult" hidden>
+              <div class="booking__resultTop">
+                <div class="tag tag--gold">Confirmed</div>
+                <div class="muted">Reference <span id="bookingRef"></span></div>
+              </div>
+              <div class="booking__resultGrid">
+                <div class="infoItem">
+                  <div class="infoItem__k">When</div>
+                  <div class="infoItem__v" id="bookingWhen"></div>
+                </div>
+                <div class="infoItem">
+                  <div class="infoItem__k">Service</div>
+                  <div class="infoItem__v" id="bookingService"></div>
+                </div>
+                <div class="infoItem">
+                  <div class="infoItem__k">Barber</div>
+                  <div class="infoItem__v" id="bookingBarber"></div>
+                </div>
+              </div>
+              <div class="booking__resultActions">
+                <a class="btn btn--soft" id="bookingIcs" download="aurum-appointment.ics">Add to calendar</a>
+                <button class="btn btn--ghost" type="button" id="bookingNew">Book another</button>
+              </div>
+              <p class="fineprint">This is a client-side demo booking. Connect to a real scheduler when ready.</p>
+            </div>
+          </form>
+
+          <aside class="booking__aside reveal" data-glass aria-label="Booking details">
+            <h3 class="h3">What to expect</h3>
+            <ul class="bullets">
+              <li>Quick consultation when you arrive</li>
+              <li>Precision cut + finish to match your style</li>
+              <li>Text confirmation (optional)</li>
+            </ul>
+            <div class="booking__hours">
+              <div class="infoItem">
+                <div class="infoItem__k">Hours</div>
+                <div class="infoItem__v">Tue–Fri 10–19 • Sat 10–17</div>
+              </div>
+              <div class="infoItem">
+                <div class="infoItem__k">Phone</div>
+              <div class="infoItem__v">+1 (212) 555-0123</div>
+              </div>
+            </div>
+            <a class="btn btn--ghost" href="#contact">Questions? Message us</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-label="Services">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Services, refined.</h2>
+          <p class="subhead">Modern techniques, classic discipline—tailored to your face shape and lifestyle.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="glassCard reveal" data-glass>
+            <h3 class="h3">Precision cut</h3>
+            <p>Scissor + clipper work with a finish that grows out clean.</p>
+            <div class="cardRow">
+              <span class="tag">35–45 min</span>
+              <span class="tag tag--gold">Most popular</span>
+            </div>
+          </article>
+
+          <article class="glassCard reveal" data-glass>
+            <h3 class="h3">Skin fade</h3>
+            <p>Seamless gradients and sharp detailing—photo-ready in any light.</p>
+            <div class="cardRow">
+              <span class="tag">40–55 min</span>
+              <span class="tag">Detail finish</span>
+            </div>
+          </article>
+
+          <article class="glassCard reveal" data-glass>
+            <h3 class="h3">Beard design</h3>
+            <p>Line-up, shape, and balance. Optional hot towel for comfort.</p>
+            <div class="cardRow">
+              <span class="tag">20–35 min</span>
+              <span class="tag">Aftercare</span>
+            </div>
+          </article>
+
+          <article class="glassCard reveal" data-glass>
+            <h3 class="h3">Kids cut</h3>
+            <p>Calm pacing, clean edges, and a style that’s easy to maintain.</p>
+            <div class="cardRow">
+              <span class="tag">25–35 min</span>
+              <span class="tag">Ages 6–12</span>
+            </div>
+          </article>
+
+          <article class="glassCard reveal" data-glass>
+            <h3 class="h3">Line-up</h3>
+            <p>Temple, hairline, and beard touch-up—sharp in minutes.</p>
+            <div class="cardRow">
+              <span class="tag">10–15 min</span>
+              <span class="tag">Quick refresh</span>
+            </div>
+          </article>
+
+          <article class="glassCard reveal" data-glass>
+            <h3 class="h3">Hot towel ritual</h3>
+            <p>Warm towel + soothing finish for a quieter, premium reset.</p>
+            <div class="cardRow">
+              <span class="tag">Add-on</span>
+              <span class="tag tag--gold">Relax</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="pricing" aria-label="Pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Straightforward pricing.</h2>
+          <p class="subhead">No surprises—just premium work and thoughtful details.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="priceCard reveal" data-glass>
+            <div class="priceCard__top">
+              <h3 class="h3">Classic</h3>
+              <p class="muted">Clean cut, sharp finish.</p>
+            </div>
+            <div class="priceCard__price">
+              <span class="price">$35</span>
+              <span class="muted">/ visit</span>
+            </div>
+            <ul class="bullets">
+              <li>Consultation</li>
+              <li>Cut + style</li>
+              <li>Neck cleanup</li>
+            </ul>
+            <a class="btn btn--ghost" href="#booking">Book Classic</a>
+          </article>
+
+          <article class="priceCard priceCard--featured reveal" data-glass>
+            <div class="priceCard__badge">Recommended</div>
+            <div class="priceCard__top">
+              <h3 class="h3">Signature</h3>
+              <p class="muted">Fade-ready with detail work.</p>
+            </div>
+            <div class="priceCard__price">
+              <span class="price">$49</span>
+              <span class="muted">/ visit</span>
+            </div>
+            <ul class="bullets">
+              <li>Precision fade</li>
+              <li>Texture + shape</li>
+              <li>Style finish</li>
+            </ul>
+            <a class="btn btn--gold" href="#booking">Book Signature</a>
+          </article>
+
+          <article class="priceCard reveal" data-glass>
+            <div class="priceCard__top">
+              <h3 class="h3">Cut + beard</h3>
+              <p class="muted">Full look, balanced.</p>
+            </div>
+            <div class="priceCard__price">
+              <span class="price">$65</span>
+              <span class="muted">/ visit</span>
+            </div>
+            <ul class="bullets">
+              <li>Cut + fade</li>
+              <li>Beard design</li>
+              <li>Hot towel option</li>
+            </ul>
+            <a class="btn btn--ghost" href="#booking">Book Cut + Beard</a>
+          </article>
+        </div>
+
+        <div class="priceListWrap reveal" data-glass aria-label="Full price list">
+          <div class="priceListHead">
+            <h3 class="h3">Full price list</h3>
+            <p class="muted">Popular combos above—everything else below.</p>
+          </div>
+          <div class="priceList">
+            <div class="priceRow">
+              <div class="priceRow__name">Line-up</div>
+              <div class="priceRow__meta">10–15 min</div>
+              <div class="priceRow__price">$15</div>
+            </div>
+            <div class="priceRow">
+              <div class="priceRow__name">Kids cut</div>
+              <div class="priceRow__meta">25–35 min</div>
+              <div class="priceRow__price">$25</div>
+            </div>
+            <div class="priceRow">
+              <div class="priceRow__name">Beard trim</div>
+              <div class="priceRow__meta">20–30 min</div>
+              <div class="priceRow__price">$25</div>
+            </div>
+            <div class="priceRow">
+              <div class="priceRow__name">Hot towel ritual (add-on)</div>
+              <div class="priceRow__meta">+10 min</div>
+              <div class="priceRow__price">$10</div>
+            </div>
+            <div class="priceRow">
+              <div class="priceRow__name">Head shave</div>
+              <div class="priceRow__meta">35–45 min</div>
+              <div class="priceRow__price">$40</div>
+            </div>
+          </div>
+          <p class="fineprint">Update prices, times, and service names to match your shop.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-label="Gallery">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Cuts that photograph well.</h2>
+          <p class="subhead">A clean silhouette, crisp lines, and subtle texture—every time.</p>
+        </div>
+
+        <div class="masonry">
+          <figure class="shot reveal" data-glass>
+            <img class="shot__img" loading="lazy" alt="Modern low taper haircut" src="https://images.unsplash.com/photo-1599351431613-18ef1fdd27e1?auto=format&fit=crop&w=1400&q=70">
+            <div class="shot__cap">
+              <span class="shot__title">Low taper</span>
+              <span class="shot__meta">texture + matte finish</span>
+            </div>
+          </figure>
+          <figure class="shot reveal" data-glass>
+            <img class="shot__img" loading="lazy" alt="Crisp skin fade haircut" src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=1400&q=70">
+            <div class="shot__cap">
+              <span class="shot__title">Skin fade</span>
+              <span class="shot__meta">clean gradient</span>
+            </div>
+          </figure>
+          <figure class="shot reveal" data-glass>
+            <img class="shot__img" loading="lazy" alt="Barber shaping a beard" src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1400&q=70">
+            <div class="shot__cap">
+              <span class="shot__title">Beard design</span>
+              <span class="shot__meta">balanced lines</span>
+            </div>
+          </figure>
+          <figure class="shot reveal" data-glass>
+            <img class="shot__img" loading="lazy" alt="Classic haircut in a premium barbershop" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=70">
+            <div class="shot__cap">
+              <span class="shot__title">Classic cut</span>
+              <span class="shot__meta">soft taper</span>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="reviews" aria-label="Reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Trusted by regulars.</h2>
+          <p class="subhead">A calm space. A sharp result. Repeatable quality.</p>
+        </div>
+
+        <div class="tSlider reveal" data-glass aria-label="Testimonials slider">
+          <div class="tSlider__top">
+            <div class="tSlider__hint muted">Swipe or use arrows</div>
+            <div class="tSlider__controls" aria-label="Testimonials controls">
+              <button class="iconBtn" type="button" data-ts-prev aria-label="Previous testimonial">‹</button>
+              <button class="iconBtn" type="button" data-ts-next aria-label="Next testimonial">›</button>
+            </div>
+          </div>
+
+          <div class="tSlider__viewport" data-ts-viewport>
+            <div class="tSlider__track" data-ts-track>
+              <figure class="quoteCard" data-ts-slide>
+                <blockquote>“Best fade I’ve had in years. Clean, fast, and the finish is elite.”</blockquote>
+                <figcaption>— Jordan M.</figcaption>
+              </figure>
+              <figure class="quoteCard" data-ts-slide>
+                <blockquote>“They actually listen. The cut grows out perfectly.”</blockquote>
+                <figcaption>— Sam R.</figcaption>
+              </figure>
+              <figure class="quoteCard" data-ts-slide>
+                <blockquote>“Premium vibe without the attitude. Worth every dollar.”</blockquote>
+                <figcaption>— Alex K.</figcaption>
+              </figure>
+              <figure class="quoteCard" data-ts-slide>
+                <blockquote>“Super consistent. Same sharp result every visit—no guessing.”</blockquote>
+                <figcaption>— Chris D.</figcaption>
+              </figure>
+              <figure class="quoteCard" data-ts-slide>
+                <blockquote>“Clean shop, great music, and the beard work is top tier.”</blockquote>
+                <figcaption>— Mark P.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="tSlider__dots" data-ts-dots aria-label="Testimonials pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit" aria-label="Visit us">
+      <div class="container">
+        <div class="visit">
+          <div class="visit__info reveal" data-glass>
+            <h2 class="h2">Visit Aurum.</h2>
+            <p class="subhead">Downtown • walk-ins when available • appointments recommended</p>
+
+            <div class="infoGrid">
+              <div class="infoItem">
+                <div class="infoItem__k">Hours</div>
+                <div class="infoItem__v">
+                  Tue–Fri: 10:00–19:00<br>
+                  Sat: 10:00–17:00<br>
+                  Sun–Mon: Closed
+                </div>
+              </div>
+              <div class="infoItem">
+                <div class="infoItem__k">Location</div>
+              <div class="infoItem__v">225 W 29th St, New York, NY</div>
+              </div>
+              <div class="infoItem">
+                <div class="infoItem__k">Contact</div>
+              <div class="infoItem__v">+1 (212) 555-0123</div>
+              </div>
+            </div>
+
+            <div class="visit__actions">
+              <a class="btn btn--gold" href="#booking">Book now</a>
+              <a class="btn btn--ghost" href="#services">See services</a>
+            </div>
+
+            <p class="fineprint">Tip: replace the address/phone with your real details.</p>
+          </div>
+
+          <div class="visit__map reveal" data-glass aria-label="Interior photo">
+            <img class="mapImg" loading="lazy" alt="Aurum Barbers interior" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1400&q=70">
+            <div class="mapPh__cap">
+              <span class="tag">Easy parking</span>
+              <span class="tag tag--gold">Near transit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="map" aria-label="Google Maps">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Find us on the map.</h2>
+          <p class="subhead">Replace the location with your real address when you’re ready.</p>
+        </div>
+
+        <div class="mapEmbed reveal" data-glass>
+          <iframe
+            title="Google Maps location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=36.1699,-115.1398&output=embed">
+          </iframe>
+          <div class="mapEmbed__bar">
+            <div class="tag">Pinned location (USA)</div>
+            <a class="btn btn--soft" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact" aria-label="Contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="h2">Contact &amp; booking requests.</h2>
+          <p class="subhead">Send a message and we’ll confirm availability. For same-day, call us.</p>
+        </div>
+
+        <div class="contact">
+          <form class="contact__form reveal" data-glass id="contactForm" novalidate>
+            <div class="formGrid">
+              <label class="field">
+                <span class="field__label">Name</span>
+                <input class="input" name="name" autocomplete="name" placeholder="Your name" required>
+              </label>
+              <label class="field">
+                <span class="field__label">Phone</span>
+                <input
+                  class="input"
+                  name="phone"
+                  autocomplete="tel"
+                  inputmode="numeric"
+                  placeholder="2125550123"
+                  minlength="10"
+                  maxlength="11"
+                  pattern="^\d{10}$|^1\d{10}$"
+                  title="US phone: 10 digits, or 11 digits starting with 1"
+                  data-phone
+                  aria-describedby="contactPhoneError"
+                  required>
+                <span class="field__error" id="contactPhoneError" aria-live="polite"></span>
+              </label>
+              <label class="field field--full">
+                <span class="field__label">Message</span>
+                <textarea class="input input--ta" name="message" rows="5" placeholder="Desired service, date/time, and any notes…" required></textarea>
+              </label>
+            </div>
+
+            <div class="formActions">
+              <button class="btn btn--gold" type="submit">Send message</button>
+              <p class="fineprint" id="contactStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <aside class="contact__info reveal" data-glass>
+            <h3 class="h3">Quick contact</h3>
+            <div class="infoGrid infoGrid--stack">
+              <div class="infoItem">
+                <div class="infoItem__k">Phone</div>
+                <div class="infoItem__v">+1 (212) 555-0123</div>
+              </div>
+              <div class="infoItem">
+                <div class="infoItem__k">Email</div>
+                <div class="infoItem__v">hello@aurumbarbers.com</div>
+              </div>
+              <div class="infoItem">
+                <div class="infoItem__k">Address</div>
+                <div class="infoItem__v">225 W 29th St, New York, NY</div>
+              </div>
+            </div>
+            <div class="contact__cta">
+              <a class="btn btn--ghost" href="#visit">Hours &amp; location</a>
+              <a class="btn btn--soft" href="#pricing">Price list</a>
+            </div>
+            <p class="fineprint">This form is a frontend demo. Hook it to email/WhatsApp when you’re ready.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="brand brand--sm">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__text">
+            <span class="brand__name">Aurum</span>
+            <span class="brand__sub">Barbers</span>
+          </span>
+        </div>
+        <p class="muted">Luxury grooming. Modern craft. Clean finishes.</p>
+      </div>
+      <div class="footer__right">
+        <a class="footer__link" href="#services">Services</a>
+        <a class="footer__link" href="#pricing">Pricing</a>
+        <a class="footer__link" href="#visit">Visit</a>
+        <a class="footer__link" href="#contact">Contact</a>
+        <span class="footer__copy muted">© <span id="year"></span> Aurum Barbers</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
